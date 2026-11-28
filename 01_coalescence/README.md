@@ -1,0 +1,3 @@
+# Coalescence and objective separation
+
+`COALESCENCE.md` derives the analytic bounds and gives the intermediate-value proof for the half-word with fixed s = 3/2. `signs.py` checks the two signs at the right endpoint in outward-rounded arithmetic and evaluates the asymptotic gap. `explicit12.py` illustrates real trace roots on the one-sided coupling interval. `box.py` verifies an additional continuous existence result on a rectangular parameter box using Poincare–Miranda face signs. `verify.py` composes the propagators and integrates each pulse's constant dynamical expectation independently at sample couplings. The sampled checks themselves do not establish continuum existence.

@@ -1,0 +1,5 @@
+# Certified root of the parking shoot
+
+The three unknowns describe the incident equatorial projection, hold half-length and regular access length. Four conserved quantities reduce simultaneous return to three scalar equations. A common analytic enclosure at a singular endpoint is constructed using a complex ball fixed-point argument. `lockproof_bb/check.py` checks the self-map and the order-56 Cauchy tails at 1/256. `parking.py` and `interior.py` certify admissibility on the full hold and slack on the central half.
+
+Two C++ Taylor–Picard kernels propagate the launched state and first sensitivities and accumulate the length integral. Each `validate.py` encloses its Krawczyk image in the specified input box, checks the return orientation and verifies the cost intervals printed in the paper. The independent `lockproof_audit` implementation uses higher local orders and produces the inclusion within 0.041 times the box radius. This tighter image supplies the input box for the reference regeneration in Step 4. Uniqueness here refers to a root in this shooting box.

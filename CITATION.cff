@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and this accompanying verification software."
+title: "Objective Separation and Bright Singular Parking in Co-Driven Geometric Rydberg CZ Gates"
+type: software
+date-released: "2026-11-28"
+authors:
+  - family-names: "Dialectics"
+    affiliation: "Independent Researcher"
+    email: "DialecTics123@users.noreply.github.com"
+repository-code: "https://github.com/DialecTics123/geometric-rydberg-cz"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Objective Separation and Bright Singular Parking in Co-Driven Geometric Rydberg CZ Gates"
+  year: 2026
+  url: "https://github.com/DialecTics123/geometric-rydberg-cz"
+  authors:
+    - family-names: "Dialectics"
+      affiliation: "Independent Researcher"
+      email: "DialecTics123@users.noreply.github.com"
